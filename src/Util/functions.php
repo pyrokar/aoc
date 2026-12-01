@@ -72,3 +72,20 @@ function str_rot(string $s, int $n = 13): string
     $rep = substr((string) $letters, $n * 2) . substr((string) $letters, 0, $n * 2);
     return strtr($s, $letters, $rep);
 }
+
+/**
+ * Increment when isset, else init with default
+ *
+ * @param ?int $a
+ *
+ * @param-out int $a
+ *
+ * @param int $delta
+ * @param int $default
+ *
+ * @return void
+ */
+function inc(?int &$a, int $delta = 1, int $default = 0): void
+{
+    isset($a) ? $a += $delta : $a = $default + $delta;
+}

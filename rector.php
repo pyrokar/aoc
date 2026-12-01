@@ -41,7 +41,6 @@ return RectorConfig::configure()
         SimplifyIfReturnBoolRector::class,
         ShortenElseIfRector::class,
         SimplifyEmptyCheckOnEmptyArrayRector::class,
-        DisallowedEmptyRuleFixerRector::class,
         // readability (codeStyle)
         FlipTypeControlToUseExclusiveTypeRector::class,
     ])
