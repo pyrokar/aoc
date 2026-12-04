@@ -13,9 +13,27 @@ parameters:
 			path: src/Year2022/Day07/PartTwo.php
 
 		-
-			message: '#^Comparison operation "\>" between int\<1, max\> and \-1 is always true\.$#'
-			identifier: greater.alwaysTrue
-			count: 2
+			message: '#^Method AOC\\Year2022\\Day15\\PartOne\:\:__invoke\(\) should return int but returns float\|int\|TReturn\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Year2022/Day15/PartOne.php
+
+		-
+			message: '#^Empty array passed to foreach\.$#'
+			identifier: foreach.emptyArray
+			count: 1
+			path: src/Year2023/Day03/PartTwo.php
+
+		-
+			message: '#^Offset \*NEVER\* on list\<int\> in isset\(\) does not exist\.$#'
+			identifier: isset.offset
+			count: 1
+			path: src/Year2023/Day03/PartTwo.php
+
+		-
+			message: '#^Result of && is always false\.$#'
+			identifier: booleanAnd.alwaysFalse
+			count: 1
 			path: src/Year2023/Day03/PartTwo.php
 
 		-

@@ -16,7 +16,7 @@
         "symfony/event-dispatcher": "^v8.0"
     },
 	"require-dev": {
-		"phpstan/phpstan": "^2.1",
+		"phpstan/phpstan": "^2.3",
         "phpstan/phpstan-symfony": "^2.0",
 		"phpunit/phpunit": "^12.3",
 		"roave/security-advisories": "dev-latest",

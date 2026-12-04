@@ -4,6 +4,8 @@ parameters:
         - src
         - tests
     tmpDir: ./.phpstan.cache/
+    bootstrapFiles:
+        - tests/bootstrap.php
 includes:
     - phpstan-baseline.neon
     - vendor/thecodingmachine/phpstan-safe-rule/phpstan-safe-rule.neon
